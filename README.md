@@ -87,9 +87,4 @@ Amazon Bedrock and Google Cloud).
 
 ---
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=joaofrancowork&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaofrancowork&layout=compact&hide_border=true" height="160" alt="Top languages" />
-</p>
-
 📫 [eleva-ai.pt](https://www.eleva-ai.pt) · Open to **AI Engineer** roles in Europe
