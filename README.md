@@ -2,7 +2,8 @@
 
 **AI Product Engineer** · Co-founder of [ELEVA](https://www.eleva-ai.pt) · Portugal
 
-10 years of product design, 8 of writing code, the last 2 building LLM systems for small businesses.
+Product designer turned AI engineer: six years designing digital products and campaigns for brands such as
+Continente, MEO and Rock in Rio, now building LLM systems for small businesses.
 I take an AI feature from the customer's problem to a designed, tested and shipped system, and I care
 about what happens after the demo: evals, guardrails, cost, latency and the person on the other side
 of the conversation. Design portfolio: [joaofranco.framer.website](https://joaofranco.framer.website)
