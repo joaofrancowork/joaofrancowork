@@ -1,14 +1,18 @@
 # Hi, I'm João 
 
-**AI Engineer** with a product and UX background · Founder of [ELEVA](https://www.eleva-ai.pt) · Portugal 🇵🇹
+**AI Product Engineer** · Co-founder of [ELEVA](https://www.eleva-ai.pt) · Portugal 🇵🇹
 
-I build LLM systems that do real work for real businesses, and I care about what happens after
-the demo: evals, guardrails, cost, latency and the person on the other side of the conversation.
+10 years of product design, 8 of writing code, the last 2 building LLM systems for real businesses.
+I take an AI feature from the customer's problem to a designed, tested and shipped system, with no
+hand-off in the middle, and I care about what happens after the demo: evals, guardrails, cost,
+latency and the person on the other side of the conversation.
 
 - 🤖 **Agents & tool use**: multi-agent systems on Claude with typed tools, code-controlled orchestration and human approval
 - 🔎 **RAG**: hybrid retrieval, reranking, grounded answers with citations, and the evals to prove it
 - 📏 **Evals first**: labelled sets, LLM-as-judge, regression gates in CI
-- 🧭 **Product sense**: I start from the user's pain and ship the smallest thing that removes it
+- 🧭 **Product and design**: discovery with the customer, conversation design and UI, then the smallest thing that removes the pain
+
+📄 [Design portfolio](https://joaofranco.framer.website)
 
 ---
 
@@ -87,4 +91,4 @@ Amazon Bedrock and Google Cloud).
 
 ---
 
-📫 [eleva-ai.pt](https://www.eleva-ai.pt) · Open to **AI Engineer** roles in Europe
+📫 [eleva-ai.pt](https://www.eleva-ai.pt) · Open to **AI Product Engineer**, Design Engineer (AI) and Forward Deployed roles in Europe
