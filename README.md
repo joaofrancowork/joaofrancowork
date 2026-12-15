@@ -10,6 +10,12 @@ I'm an AI engineer based in Lisbon 🇵🇹 and co-founder of [ELEVA](https://ww
 
 *“Actually, can we do Friday instead?”* A short message to a clinic hides a design problem I love. How does an assistant find the right appointment, check availability and keep the original slot until the patient confirms? At ELEVA I design those conversations, write the prompts and test each release.
 
+## [Dispatch Lab](https://github.com/joaofrancowork/dispatch-lab) · [Try it live ↗](https://joaofrancowork.github.io/dispatch-lab/)
+
+Can a building manager automate maintenance requests without sending the wrong team? Type a request in Portuguese or English, switch the routing rule and inspect the evidence. On 32 synthetic cases, the guarded rule cut wrong dispatches from 11 to 0 but deferred six valid requests. [Replay the errors](https://joaofrancowork.github.io/dispatch-lab/#evaluation) to see why the release check still says **HOLD**.
+
+**React · Python · FastAPI · Docker · Qdrant** · [Test runs](https://github.com/joaofrancowork/dispatch-lab/actions)
+
 ## Selected projects
 
 | Project | What it does | Stack |
@@ -33,6 +39,6 @@ More experiments → [Lead scoring under data drift](https://github.com/joaofran
 - **Backend & ML** · Python, TypeScript, FastAPI, Supabase, PyTorch, scikit-learn, Docker and GitHub Actions
 - **Product & voice** · Figma, Framer, ElevenLabs, Whisper and FFmpeg
 
-I use Claude Code as a pair programmer. I design the experiments, review the code and run the evaluations. The public demos use fictional or public data.
+I use AI coding tools including Claude Code and Codex. Dispatch Lab was built with Codex, with the test cases, evaluation code and predictions published alongside it. The public demos use fictional or public data.
 
 **Open to AI Engineer roles in Europe.** [Get in touch](mailto:joaofrancowork@gmail.com) · [See my design work](https://joaofranco.framer.website)
