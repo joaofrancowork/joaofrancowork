@@ -1,59 +1,38 @@
-### Hi, I'm João
+# Hey, I'm João 👋
 
-**AI Product Engineer** · Co-founder of [ELEVA](https://www.eleva-ai.pt) · Portugal
+### Product Designer → AI Engineer
 
-Product designer turned AI engineer: six years designing digital products and campaigns for brands such as
-Continente, MEO and Rock in Rio, now building LLM systems for small businesses.
-I take an AI feature from the customer's problem to a designed, tested and shipped system, and I care
-about what happens after the demo: evals, guardrails, cost, latency and the person on the other side
-of the conversation. Design portfolio: [joaofranco.framer.website](https://joaofranco.framer.website)
+[![AI agents, retrieval and evaluation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1600&color=3584D6&width=460&height=30&lines=Building+agents+for+small+businesses.;Testing+what+happens+when+they+get+it+wrong.)](https://github.com/joaofrancowork/rag-docs-assistant#evaluation)
 
-### What I do at ELEVA
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=framer&logoColor=white)](https://joaofranco.framer.website) [![ELEVA](https://img.shields.io/badge/ELEVA-c4f56b?style=flat-square&logoColor=black)](https://www.eleva-ai.pt/) [![Email](https://img.shields.io/badge/Email-0969da?style=flat-square&logo=gmail&logoColor=white)](mailto:joaofrancowork@gmail.com)
 
-ELEVA is a two-person company in Portugal that automates how small businesses (clinics, services,
-trades) handle bookings, enquiries and follow-up. Our client code lives in the private
-[eleva-pt](https://github.com/eleva-pt) organisation, so it does not show up on this profile.
+I'm an AI engineer based in Lisbon 🇵🇹 and co-founder of [ELEVA](https://www.eleva-ai.pt/). I started in design, working on everything from websites to campaigns for Rock in Rio Lisboa. These days I build AI assistants for small businesses.
 
-- **AI assistants for clinics** on website chat, WhatsApp and phone. I design the conversations and
-  the persona, write and version the prompts, and test each release before it reaches a client. My
-  co-founder runs the infrastructure (n8n, Supabase, Twilio, ElevenLabs).
-- **Prospecting pipeline** on the Claude API: researched and scored 199 Portuguese SMEs across
-  6+ sectors and drafted personalised outreach, with a person approving every email.
-- **Personalised demo videos**: one narrated demo per prospect, built with TTS, Whisper and ffmpeg.
+*“Actually, can we do Friday instead?”* A short message to a clinic hides a design problem I love. How does an assistant find the right appointment, check availability and keep the original slot until the patient confirms? At ELEVA I design those conversations, write the prompts and test each release.
 
-### About these repositories
+## Selected projects
 
-These are open-source, standalone versions of problems I met at ELEVA, rebuilt so anyone can read
-and run them without client data. I published them in November 2026, which is why they all start
-on the same day.
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[Document Q&A](https://github.com/joaofrancowork/rag-docs-assistant)** | Answers questions about PDFs, cites the page and can decline to answer. I tested five retrieval setups on 32 questions, including three with no answer. | Python · FastAPI · BM25 · Docker |
+| **[Sales agents](https://github.com/joaofrancowork/multi-agent-sales-assistant)** | Three agents research a business, qualify it and draft an email for human review. The ELEVA workflow behind this demo scored 199 Portuguese businesses. You can replay the public version offline with fictional leads. | Claude · Python · Tool calling |
+| **[Intent routing](https://github.com/joaofrancowork/llm-finetune-lab)** | Compares a small language model with a linear classifier across 77 support intents. All three runs use the same 3,080 test messages. | Qwen · LoRA · PyTorch · scikit-learn |
+| **[MCP toolkit](https://github.com/joaofrancowork/mcp-server-toolkit)** | Gives agents read-only SQL, CSV profiling and JSON queries. Tests check what happens when untrusted content tries to steer a tool call. | TypeScript · MCP |
+| **[Voice demos](https://github.com/joaofrancowork/voice-demo-generator)** | Turns a script into a narrated video, aligns captions and flags scenes where the voice skipped or changed words. | ElevenLabs · Whisper · FFmpeg |
 
-**How they were built.** I work with AI coding agents (Claude Code) as a pair programmer: I choose
-the problem, the architecture and the evaluation, the agent writes much of the code, and I review,
-run and measure it. Short gaps between commits come from that workflow. The numbers in each README
-come from real runs (the LoRA fine-tune trained on my laptop in 12 minutes), and each repo has
-open issues for what comes next.
+More experiments → [Lead scoring under data drift](https://github.com/joaofrancowork/lead-scoring-ml) · [A recommender system from scratch](https://github.com/joaofrancowork/recommender-system)
 
-| Project | Where it comes from | What it shows |
-|---|---|---|
-| [multi-agent-sales-assistant](https://github.com/joaofrancowork/multi-agent-sales-assistant) | ELEVA prospecting pipeline | Three Claude agents with typed hand-offs, a small tool-use runtime, guardrails in code, traces, prompt caching, evals against labels |
-| [rag-docs-assistant](https://github.com/joaofrancowork/rag-docs-assistant) | Answering from a client's own documents | Hybrid BM25 + dense retrieval, reranking, cited answers, eval harness in CI |
-| [voice-demo-generator](https://github.com/joaofrancowork/voice-demo-generator) | ELEVA demo videos | YAML script to narrated video, Whisper-aligned captions, automatic check that the voice said the script |
-| [mcp-server-toolkit](https://github.com/joaofrancowork/mcp-server-toolkit) | Giving agents data safely | TypeScript MCP server with read-only, sandboxed tools, tested against prompt-injection-driven attacks |
-| [llm-finetune-lab](https://github.com/joaofrancowork/llm-finetune-lab) | Routing incoming messages by intent | LoRA on Qwen2.5-0.5B: 15.5% to 90.8%, and a TF-IDF baseline that ties at 91.0% |
-| [lead-scoring-ml](https://github.com/joaofrancowork/lead-scoring-ml) | Which leads to call first | A random split says ROC-AUC 0.81, the future says 0.56–0.59; calibration and drift monitoring |
-| [recommender-system](https://github.com/joaofrancowork/recommender-system) | Study project | Implicit ALS from scratch, temporal evaluation, a hybrid for cold start |
+## Two results that changed how I build
 
-### How I work
+- **[Finding the right page is only half the job.](https://github.com/joaofrancowork/rag-docs-assistant#evaluation)** On my small offline test, hybrid search put the correct page first for every answerable question, up from 86% with dense search alone. Answer accuracy stayed at 62% with the extractive generator. I'd work on answer generation next.
+- **[A simple baseline can win.](https://github.com/joaofrancowork/llm-finetune-lab#results)** Fine-tuning Qwen2.5-0.5B took accuracy from 15.5% to 90.8% on Banking77. TF-IDF with logistic regression reached 91.0%. For a fixed set of labels, I'd start with the cheaper classifier.
 
-- **Measure before and after.** Every LLM feature gets an eval set and a baseline, and sometimes
-  the baseline wins.
-- **Simple until proven otherwise.** Workflows in code first; agents only where judgement is needed.
-- **Guardrails in code**, and a person in the loop where a mistake is expensive.
-- **Privacy by design.** EU hosting and data minimisation, especially with health data.
+## My toolkit
 
-**Tools I use day to day:** Claude and OpenAI APIs, MCP, Claude Code, Python, TypeScript, FastAPI,
-PyTorch, scikit-learn, Docker, GitHub Actions, Supabase, Cloudflare, n8n, ElevenLabs, Whisper, Figma,
-Framer.
+- **AI engineering** · Claude and OpenAI APIs, RAG, MCP, tool calling, prompt evaluation and LoRA
+- **Backend & ML** · Python, TypeScript, FastAPI, Supabase, PyTorch, scikit-learn, Docker and GitHub Actions
+- **Product & voice** · Figma, Framer, ElevenLabs, Whisper and FFmpeg
 
-Open to AI Product Engineer, Design Engineer (AI) and Forward Deployed roles in Europe ·
-[eleva-ai.pt](https://www.eleva-ai.pt)
+I use Claude Code as a pair programmer. I design the experiments, review the code and run the evaluations. The public demos use fictional or public data.
+
+**Open to AI Engineer roles in Europe.** [Get in touch](mailto:joaofrancowork@gmail.com) · [See my design work](https://joaofranco.framer.website)
