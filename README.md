@@ -1,33 +1,47 @@
-# João Franco
+<div align="center">
 
-I build AI assistants for small businesses at [ELEVA](https://www.eleva-ai.pt/), a company I co-founded in Lisbon. I started out in design, including work for Rock in Rio Lisboa. These days I spend a lot of time on what happens between a customer's message and the next action a system takes.
+# Hey, I'm João 👋
 
-Take a patient asking to move an appointment. Finding a free slot is easy. The part I care about is keeping their original booking intact if they change their mind halfway through.
+### UX/UI Designer → AI Engineer
 
-[Email](mailto:joaofrancowork@gmail.com) · [Design portfolio](https://joaofranco.framer.website) · Open to AI engineering roles in Europe
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=6C9BD1&center=true&vCenter=true&width=480&lines=designs+interfaces+and+builds+them;builds+voice+agents+and+WhatsApp+assistants;co-founder+of+ELEVA;cares+about+what+happens+after+the+demo)](https://joaopgfranco.pt)
 
-## Dispatch
+[![Website](https://img.shields.io/badge/joaopgfranco.pt-visit-6C9BD1?style=flat&logo=safari&logoColor=white)](https://joaopgfranco.pt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopgfranco/)
+[![Email](https://img.shields.io/badge/Email-say%20hi-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joaofrancowork@gmail.com)
 
-[Open the inspector](https://joaofrancowork.github.io/dispatch-lab/) · [Change the review threshold](https://joaofrancowork.github.io/dispatch-lab/#evaluation) · [Read the code](https://github.com/joaofrancowork/dispatch-lab)
+</div>
 
-A leak in the garage needs a plumber. A broken garage gate goes to access control. What should happen when a resident reports both in one message?
+I started out in graphic design, moved into UX/UI, and AI is what pulled me into engineering. Today I design interfaces and build the software behind them, from voice agents to WhatsApp assistants.
 
-Dispatch lets you inspect the evidence behind each decision. On 32 synthetic requests in Portuguese and English, adding a review rule eliminated 11 wrong assignments at the cost of sending six valid requests to a person. You can replay every one of them.
+I'm from Portugal 🇵🇹 and I studied Marketing, Design and Advertising at IADE. I co-founded [ELEVA](https://www.eleva-ai.pt/), where we help businesses cut down the manual work that takes up their day. There I built our booking system and 14 voice agents, eight of them receptionists for dental clinics. Right now I'm building software that helps property managers track repairs, manage accounts and keep residents informed. I'm a big fan of Claude and finished the full [Claude Academy](https://academy.claude.com/) learning path, from the API to building and evaluating agents.
 
-[The lift that E5 found](https://github.com/joaofrancowork/dispatch-lab/blob/main/retrieval-notes.md) · Multilingual E5 got all 22 routable requests right. With 12 review slots, character trigrams still made two more correct decisions overall. [Full experiment](https://github.com/joaofrancowork/dispatch-lab/actions/runs/49610932353).
+## What I've been building
 
-## Engineering notes
+| Project | The short version | Stack |
+|---|---|---|
+| [**Dispatch**](https://github.com/joaofrancowork/dispatch-lab) | Routes maintenance requests to the right trade in Portuguese and English, and lets you inspect the evidence behind each decision. On 32 synthetic requests, adding a review rule removed 11 wrong assignments, at the cost of sending six valid requests to a person. [Try the inspector](https://joaofrancowork.github.io/dispatch-lab/). | JavaScript · React · FastAPI · Qdrant |
+| [**RAG docs assistant**](https://github.com/joaofrancowork/rag-docs-assistant) | Answers questions over PDFs with hybrid search (keyword plus dense), reranking and a choice of Claude or OpenAI. Comes with an evaluation harness so I can see where retrieval goes wrong. | Python · RAG · FastAPI · Docker |
+| [**Multi-agent sales assistant**](https://github.com/joaofrancowork/multi-agent-sales-assistant) | Three Claude agents research a company, qualify it and draft the outreach email. A person decides whether anything gets sent. The public demo runs offline with fictional leads. | Python · Claude · Tool use |
+| [**LoRA fine-tuning lab**](https://github.com/joaofrancowork/llm-finetune-lab) | Fine-tuned Qwen2.5-0.5B with LoRA for intent classification on Banking77. Accuracy went from 15.5% zero-shot to 90.8%, next to a 91.0% TF-IDF baseline. For fixed labels like these, I'd start with the simpler model. | Python · PyTorch · LoRA |
+| [**Voice demo generator**](https://github.com/joaofrancowork/voice-demo-generator) | Turns a script into a narrated product demo video. Whisper checks the narration against the script and lines up the captions. It's the kind of tool I built for prospecting at ELEVA. | Python · ElevenLabs · Whisper · ffmpeg |
 
-| Question | Finding |
-| --- | --- |
-| [When is fine-tuning worth it?](https://github.com/joaofrancowork/llm-finetune-lab#results) | On 3,080 Banking77 messages, LoRA took Qwen from 15.5% to 90.8% accuracy. A TF-IDF classifier scored 91.0%. For these fixed labels I'd start with the simpler model. |
-| [What happens after retrieval?](https://github.com/joaofrancowork/rag-docs-assistant#evaluation) | Hybrid search found the right page first for every answerable question in a small test. The extractive answer score stayed at 62%. That points to the next experiment. |
-| [Does the model hold up over time?](https://github.com/joaofrancowork/lead-scoring-ml) | A random split gave a sales model 0.81 ROC-AUC. Testing on later contacts brought it down to 0.56–0.59. |
+There's more in my [repositories](https://github.com/joaofrancowork?tab=repositories), including lead scoring, a movie recommender and an MCP server. My portfolio also has four small browser experiments, from sketch recognition to colour extraction.
 
-## Tools from my work at ELEVA
+## The toolkit
 
-- [Sales assistant](https://github.com/joaofrancowork/multi-agent-sales-assistant) — Three Claude agents research, qualify and draft. A person decides whether to send. The public demo runs offline with fictional leads.
-- [Voice demos](https://github.com/joaofrancowork/voice-demo-generator) — Whisper checks the narration against the script and aligns captions. [Watch a sample](https://github.com/joaofrancowork/voice-demo-generator/raw/main/docs/demo.gif).
-- [MCP tools](https://github.com/joaofrancowork/mcp-server-toolkit) — A TypeScript server with read-only data tools and tests for untrusted input.
+**AI engineering**: Claude, OpenAI and Gemini APIs, agents and tool calling, MCP, RAG, evals, fine-tuning with LoRA, ElevenLabs, Whisper.
 
-I use Claude Code and Codex. The public examples use synthetic or public data. Client code stays private.
+**Code**: Python, TypeScript, JavaScript, HTML / CSS, FastAPI, pandas, scikit-learn, Docker, Supabase, Git / GitHub.
+
+**Automation**: n8n, Twilio, ffmpeg.
+
+**Design**: Figma, Framer, Webflow, UI for web and mobile, prototyping, design systems, branding.
+
+---
+
+<div align="center">
+
+If you're building something with AI or just want to talk shop, I'd like to hear from you: [joaofrancowork@gmail.com](mailto:joaofrancowork@gmail.com)
+
+</div>
