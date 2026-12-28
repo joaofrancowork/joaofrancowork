@@ -2,7 +2,7 @@
 
 # Hey, I'm João 👋
 
-### Full-Stack & AI Engineer | UX/UI Designer
+### Service Designer & AI Engineer
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=6C9BD1&center=true&vCenter=true&width=480&lines=designs+interfaces+and+builds+them;builds+voice+agents+and+WhatsApp+assistants;co-founder+of+ELEVA;cares+about+what+happens+after+the+demo)](https://joaopgfranco.pt)
 
