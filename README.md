@@ -18,7 +18,18 @@ I started out in graphic design, moved into UX/UI, and AI is what pulled me into
 
 I'm from Portugal 🇵🇹 and I studied Marketing, Design and Advertising at IADE. I co-founded [ELEVA](https://www.eleva-ai.pt/), where we help businesses cut down the manual work that takes up their day. There I built our booking system and 14 voice agents, eight of them receptionists for dental clinics. Right now I'm building software that helps property managers track repairs, manage accounts and keep residents informed. I'm a big fan of Claude and finished the full [Claude Academy](https://academy.claude.com/) learning path, from the API to building and evaluating agents.
 
-## What I've been building
+## Selected work
+
+Four products I designed and built from start to finish. Each one runs in your browser without an account.
+
+| Project | The short version | Stack |
+|---|---|---|
+| [**Acerto**](https://github.com/joaofrancowork/acerto) | Bank reconciliation that explains every match and posts it to a double-entry ledger. When two invoices fit equally well, it says so. [Open the demo](https://joaofrancowork.github.io/acerto/). | TypeScript · React · Node.js · PostgreSQL |
+| [**Crivo**](https://github.com/joaofrancowork/crivo) | Security tests for AI agents. 28 attacks and 6 ordinary customers show what each defence is worth, and what it costs. [Open the demo](https://joaofrancowork.github.io/crivo/). | Python · FastAPI · React |
+| [**Ronda**](https://github.com/joaofrancowork/ronda) | Shift handover for hospital wards, where every sentence points at the record it came from. [Open the demo](https://joaofrancowork.github.io/ronda/). | TypeScript · React · PostgreSQL · Claude |
+| [**Intervalo**](https://github.com/joaofrancowork/intervalo) | A football tactics board that shows who controls the pitch while you drag your players. [Open the board](https://joaofrancowork.github.io/intervalo/). | TypeScript · React · Web Workers · Python |
+
+## More things I've built
 
 | Project | The short version | Stack |
 |---|---|---|
@@ -28,13 +39,24 @@ I'm from Portugal 🇵🇹 and I studied Marketing, Design and Advertising at IA
 | [**LoRA fine-tuning lab**](https://github.com/joaofrancowork/llm-finetune-lab) | Fine-tuned Qwen2.5-0.5B with LoRA for intent classification on Banking77. Accuracy went from 15.5% zero-shot to 90.8%, next to a 91.0% TF-IDF baseline. For fixed labels like these, I'd start with the simpler model. | Python · PyTorch · LoRA |
 | [**Voice demo generator**](https://github.com/joaofrancowork/voice-demo-generator) | Turns a script into a narrated product demo video. Whisper checks the narration against the script and lines up the captions. It's the kind of tool I built for prospecting at ELEVA. | Python · ElevenLabs · Whisper · ffmpeg |
 
-There's more in my [repositories](https://github.com/joaofrancowork?tab=repositories), including lead scoring, a movie recommender and an MCP server. My portfolio also has four small browser experiments, from sketch recognition to colour extraction.
+## Small browser experiments
+
+Plain JavaScript with no build step. Nothing you open in them leaves your device.
+
+| Project | The short version | Stack |
+|---|---|---|
+| [**Traço**](https://github.com/joaofrancowork/traco) | Guesses what you are drawing after every stroke. The network got 2,037 of 2,400 unseen sketches right in Chrome. [Draw something](https://joaopgfranco.pt/projects/traco/index.html?lang=en). | Python · scikit-learn · Canvas |
+| [**Lado B**](https://github.com/joaofrancowork/lado-b) | Finds the four sounds closest to yours, by tone or by rhythm. [Pick a sound](https://joaopgfranco.pt/projects/lado-b/index.html?lang=en). | Web Audio · DSP · k-NN |
+| [**Tinta**](https://github.com/joaofrancowork/tinta) | Turns a photo into a palette, a poster and CSS variables. [Open a picture](https://joaopgfranco.pt/projects/tinta/index.html?lang=en). | OKLab · K-means · Canvas |
+| [**Margem**](https://github.com/joaofrancowork/margem) | Highlights the central sentences of a text, and only uses the author's words. [Paste a text](https://joaopgfranco.pt/projects/margem/index.html?lang=en). | TF-IDF · TextRank |
+
+There's more in my [repositories](https://github.com/joaofrancowork?tab=repositories), including [lead scoring](https://github.com/joaofrancowork/lead-scoring-ml), a [movie recommender](https://github.com/joaofrancowork/recommender-system) and an [MCP server](https://github.com/joaofrancowork/mcp-server-toolkit).
 
 ## The toolkit
 
 **AI engineering**: Claude, OpenAI and Gemini APIs, agents and tool calling, MCP, RAG, evals, fine-tuning with LoRA, ElevenLabs, Whisper.
 
-**Code**: Python, TypeScript, JavaScript, HTML / CSS, FastAPI, pandas, scikit-learn, Docker, Supabase, Git / GitHub.
+**Code**: Python, TypeScript, JavaScript, HTML / CSS, React, Node.js, FastAPI, PostgreSQL, Supabase, pandas, scikit-learn, Vitest, Playwright, pytest, Docker, Git / GitHub.
 
 **Automation**: n8n, Twilio, ffmpeg.
 
