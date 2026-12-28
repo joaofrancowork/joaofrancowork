@@ -7,6 +7,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=6C9BD1&center=true&vCenter=true&width=480&lines=designs+interfaces+and+builds+them;builds+voice+agents+and+WhatsApp+assistants;co-founder+of+ELEVA;cares+about+what+happens+after+the+demo)](https://joaopgfranco.pt)
 
 [![Website](https://img.shields.io/badge/joaopgfranco.pt-visit-6C9BD1?style=flat&logo=safari&logoColor=white)](https://joaopgfranco.pt)
+[![CV in English](https://img.shields.io/badge/CV-English-2F6F4F?style=flat)](https://joaopgfranco.pt/assets/CV_JoaoPedroFranco_UXUI_AI_Engineer_EN.pdf)
+[![CV em português](https://img.shields.io/badge/CV-Portugu%C3%AAs-2F6F4F?style=flat)](https://joaopgfranco.pt/assets/CV_JoaoPedroFranco_UXUI_AI_Engineer_PT.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopgfranco/)
 [![Email](https://img.shields.io/badge/Email-say%20hi-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joaofrancowork@gmail.com)
 
